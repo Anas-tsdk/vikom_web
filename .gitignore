@@ -476,3 +476,10 @@ secrets.json
 .github/instructions/
 CLAUDE.md
 AGENTS.md
+
+# Academic poster (local only)
+poster/
+
+# User testing screenshots
+/photos_after_usertesting/
+/photos_before_user_test/
