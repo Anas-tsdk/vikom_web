@@ -483,3 +483,35 @@ poster/
 # User testing screenshots
 /photos_after_usertesting/
 /photos_before_user_test/
+
+# Local images, fonts, Python scripts, and PDF exports
+*.[Pp][Nn][Gg]
+*.[Jj][Pp][Gg]
+*.[Jj][Pp][Ee][Gg]
+*.[Jj][Pp][Ee]
+*.[Jj][Ff][Ii][Ff]
+*.[Ww][Ee][Bb][Pp]
+*.[Aa][Vv][Ii][Ff]
+*.[Hh][Ee][Ii][Cc]
+*.[Hh][Ee][Ii][Ff]
+*.[Gg][Ii][Ff]
+*.[Ss][Vv][Gg]
+*.[Ii][Cc][Oo]
+*.[Bb][Mm][Pp]
+*.[Tt][Ii][Ff]
+*.[Tt][Ii][Ff][Ff]
+*.[Ww][Oo][Ff][Ff]
+*.[Ww][Oo][Ff][Ff]2
+*.[Tt][Tt][Ff]
+*.[Tt][Tt][Cc]
+*.[Oo][Tt][Ff]
+*.[Ee][Oo][Tt]
+*.[Pp][Yy]
+*.[Pp][Yy][Ww]
+__pycache__/
+*.[Pp][Dd][Ff]
+
+# Images used by the frontend
+!/frontend/public/logo-placeholder-transparent.png
+!/frontend/public/logo-placeholder-transparent-2.png
+!/frontend/public/vite.svg
