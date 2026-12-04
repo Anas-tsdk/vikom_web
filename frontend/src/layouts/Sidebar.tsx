@@ -29,7 +29,7 @@ const Sidebar: React.FC = () => {
       </div>
 
       {/* Navigation links */}
-      <Nav className="flex-column sidebar-nav">
+      <Nav className="flex-column flex-nowrap sidebar-nav">
         {/* Dashboard - available to all roles */}
         <Nav.Link 
           as={Link} 
@@ -59,16 +59,6 @@ const Sidebar: React.FC = () => {
               <i className="bi bi-briefcase" aria-hidden="true"></i>
               {t('Avtaler')}
             </Nav.Link>
-            {isHeadNurseRole(role) && (
-              <Nav.Link
-                as={Link}
-                to="/appointments/create"
-                className={`nav-link-create-appointment ${isActive('/appointments/create') ? 'active' : ''}`}
-              >
-                <i className="bi bi-calendar-plus" aria-hidden="true"></i>
-                {t('Opprett avtale')}
-              </Nav.Link>
-            )}
             {isHeadNurseRole(role) && (
               <Nav.Link
                 as={Link}
@@ -103,6 +93,17 @@ const Sidebar: React.FC = () => {
               >
                 <i className="bi bi-person-badge" aria-hidden="true"></i>
                 {t('Sykepleiere')}
+              </Nav.Link>
+            )}
+            {isHeadNurseRole(role) && (
+              <Nav.Link
+                as={Link}
+                to="/appointments/create"
+                active={isActive('/appointments/create')}
+                className="mt-auto"
+              >
+                <i className="bi bi-calendar-plus" aria-hidden="true"></i>
+                {t('Opprett avtale')}
               </Nav.Link>
             )}
           </>

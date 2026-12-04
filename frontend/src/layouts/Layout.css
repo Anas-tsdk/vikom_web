@@ -15,7 +15,7 @@
 /* Content area with both sidebar and navbar */
 .content-with-sidebar {
   margin-left: 16.25rem; /* matches sidebar width */
-  padding-top: 2.25rem; /* accounts for fixed navbar height */
+  padding-top: 4.75rem; /* accounts for fixed navbar height */
   padding-left: 2rem;
   padding-right: 2rem;
   padding-bottom: 2rem;
@@ -28,8 +28,8 @@
   /* Content takes full width on mobile */
   .content-with-sidebar {
     margin-left: 0;
-    padding: 1rem;
-    padding-top: 4.75rem; /* maintains navbar spacing */
+    padding-inline: var(--space-4);
+    padding-bottom: var(--space-4);
   }
 
   .content-with-navbar {

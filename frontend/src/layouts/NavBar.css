@@ -17,17 +17,7 @@
     left: 16.25rem; /* matches sidebar width */
     width: calc(100% - 16.25rem);
     border-bottom: none; /* removes border for authenticated layout */
-    /* The authenticated navbar is a transparent fixed overlay. Let clicks fall
-       through its empty area to the page content beneath (e.g. breadcrumb
-       links), while its own controls re-enable pointer events below. */
-    pointer-events: none;
-}
-
-.navbar-with-sidebar .user-dropdown-wrapper,
-.navbar-with-sidebar .navbar-toggler,
-.navbar-with-sidebar .mobile-sidebar-menu,
-.navbar-with-sidebar .mobile-account-tools {
-    pointer-events: auto;
+    background-color: var(--bs-white);
 }
 
 /* Logo in navbar - only visible when user is not authenticated */
@@ -119,6 +109,7 @@
 
 .user-dropdown .dropdown-menu {
     min-width: 15rem;
+    background-color: var(--bs-white);
 }
 
 .user-dropdown .dropdown-toggle {
@@ -196,16 +187,6 @@
     font-weight: 500;
     text-align: right;
     transition: all 0.2s ease;
-}
-
-.mobile-sidebar-menu .nav-link.nav-link-create-appointment {
-    color: var(--bs-purple);
-    font-weight: 700;
-}
-
-.mobile-sidebar-menu .nav-link.nav-link-create-appointment.active {
-    color: var(--bs-white);
-    background-color: var(--bs-purple);
 }
 
 .mobile-sidebar-menu .nav-link:hover {
@@ -297,6 +278,11 @@
     .navbar-with-sidebar {
         left: 0;
         width: 100%;
+    }
+
+    .navbar-with-sidebar .navbar-collapse {
+        max-height: calc(100dvh - 4.75rem);
+        overflow-y: auto;
     }
 
     .navbar-container {

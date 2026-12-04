@@ -123,17 +123,6 @@ const NavBar: React.FC = () => {
                       {isHeadNurseRole(role) && (
                         <Nav.Link
                           as={Link}
-                          to="/appointments/create"
-                          onClick={closeMobileMenu}
-                          className={`nav-link-create-appointment ${isActive('/appointments/create') ? 'active' : ''}`}
-                        >
-                          <i className="bi bi-calendar-plus me-2" aria-hidden="true"></i>
-                          {t('Opprett avtale')}
-                        </Nav.Link>
-                      )}
-                      {isHeadNurseRole(role) && (
-                        <Nav.Link
-                          as={Link}
                           to="/appointments/cancelled"
                           onClick={closeMobileMenu}
                           className={isActive('/appointments/cancelled') ? 'active' : ''}
@@ -157,6 +146,16 @@ const NavBar: React.FC = () => {
                           className={isActive('/nurses') ? 'active' : ''}
                         >
                           {t('Sykepleiere')}
+                        </Nav.Link>
+                      )}
+                      {isHeadNurseRole(role) && (
+                        <Nav.Link
+                          as={Link}
+                          to="/appointments/create"
+                          onClick={closeMobileMenu}
+                          className={isActive('/appointments/create') ? 'active' : ''}
+                        >
+                          {t('Opprett avtale')}
                         </Nav.Link>
                       )}
                     </>
